@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好用日曆 GoodCal — 隱私權政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, "Helvetica Neue", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.75; max-width: 760px; margin: 0 auto; padding: 40px 24px 80px;
+    color: #1c1c1e; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e5e7; background: #1c1c1e; }
+    .box { background: #2c2c2e !important; border-color: #3a3a3c !important; }
+    th { background: #2c2c2e !important; }
+    td, th { border-color: #3a3a3c !important; }
+  }
+  h1 { font-size: 1.9rem; margin-bottom: 4px; }
+  h2 { font-size: 1.2rem; margin-top: 2.2em; padding-bottom: 6px; border-bottom: 1px solid rgba(128,128,128,.25); }
+  .sub { color: #8a8a8e; font-size: .9rem; margin-top: 0; }
+  .box { background: #f5f5f7; border: 1px solid #e0e0e2; border-radius: 10px; padding: 14px 18px; margin: 18px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: .93rem; }
+  th, td { border: 1px solid #e0e0e2; padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { background: #f5f5f7; font-weight: 600; }
+  code { background: rgba(128,128,128,.15); padding: 1px 5px; border-radius: 4px; font-size: .88em; }
+  a { color: #0071e3; }
+  ul { padding-left: 1.3em; }
+  li { margin: 6px 0; }
+</style>
+</head>
+<body>
+
+<h1>好用日曆 GoodCal 隱私權政策</h1>
+<p class="sub">最後更新日期：2026 年 7 月 20 日</p>
+
+<div class="box">
+  <strong>核心原則：好用日曆不會蒐集、儲存或傳送你的任何個人資料。</strong><br>
+  本 App 沒有帳號系統、沒有分析追蹤、沒有廣告，也沒有任何後端伺服器儲存你的資料。
+  所有設定與資料都只留在你自己的 Mac 上。
+</div>
+
+<h2>一、我們不蒐集哪些資料</h2>
+<ul>
+  <li>不蒐集姓名、電子郵件、電話或任何身分識別資訊</li>
+  <li>不蒐集或上傳你的行事曆內容</li>
+  <li>不蒐集或記錄你的所在位置</li>
+  <li>不使用任何分析、追蹤或廣告 SDK</li>
+  <li>不會為了跨 App 或跨網站追蹤而使用你的資料</li>
+</ul>
+
+<h2>二、App 存取的系統權限與用途</h2>
+<p>好用日曆會向你請求以下權限。你可以隨時在「系統設定 › 隱私權與安全性」中撤銷，撤銷後僅相關功能停止運作，其他功能不受影響。</p>
+
+<table>
+  <tr><th>權限</th><th>用途</th><th>資料流向</th></tr>
+  <tr>
+    <td>位置（使用 App 期間）</td>
+    <td>取得你所在地的即時天氣與地名</td>
+    <td>僅將經緯度傳送給天氣服務以查詢天氣，<strong>不儲存、不記錄軌跡</strong>。若你拒絕授權，App 會改用台北作為預設地點</td>
+  </tr>
+  <tr>
+    <td>行事曆</td>
+    <td>在面板與月曆上顯示你的行程、以及「快速新增行程」功能</td>
+    <td><strong>完全在你的裝置本機讀取與寫入</strong>，行程內容不會離開你的 Mac，也不會傳送給我們或任何第三方</td>
+  </tr>
+  <tr>
+    <td>通知</td>
+    <td>行程開始前提醒、自訂倒數日提醒</td>
+    <td>通知全部由你的 Mac 在本機排程與發送，不經過任何伺服器</td>
+  </tr>
+</table>
+
+<h2>三、第三方服務</h2>
+<p>為提供天氣、假日與匯率功能，App 會向以下公開服務發出查詢。這些請求<strong>不包含任何可識別你身分的資訊</strong>，也不需要註冊或金鑰。</p>
+
+<table>
+  <tr><th>服務</th><th>用途</th><th>傳送的內容</th></tr>
+  <tr>
+    <td><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></td>
+    <td>天氣與預報</td>
+    <td>僅傳送查詢用的經緯度座標</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.jsdelivr.com/" target="_blank" rel="noopener">jsDelivr CDN</a></td>
+    <td>下載台灣國定假日與補班日資料（每半年一次）</td>
+    <td>僅為下載公開的假日資料檔，不傳送任何個人資料</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.exchangerate-api.com/" target="_blank" rel="noopener">ExchangeRate-API</a></td>
+    <td>匯率（此模組預設關閉）</td>
+    <td>僅為查詢公開匯率，不傳送任何個人資料</td>
+  </tr>
+</table>
+
+<h2>四、資料儲存位置</h2>
+<ul>
+  <li><strong>偏好設定</strong>（主題、模組開關與排序、日期格式、倒數日）：儲存在你 Mac 的本機偏好設定中</li>
+  <li><strong>試用期起始日</strong>：儲存在你 Mac 的鑰匙圈（Keychain）中，僅用於判斷免費試用是否到期</li>
+  <li><strong>假日資料快取</strong>：儲存在你 Mac 的本機，供離線使用</li>
+</ul>
+<p>以上資料<strong>全部只存在你的裝置上</strong>，不會同步或上傳到任何伺服器。刪除 App 即可移除偏好設定與快取。</p>
+
+<h2>五、訂閱與付款</h2>
+<p>好用日曆提供 30 天免費試用，之後採自動續訂訂閱制。所有付款程序<strong>皆由 Apple 的 App Store 處理</strong>，我們不會接觸、蒐集或儲存你的付款資訊、信用卡號或 Apple ID。訂閱管理與取消請至「App Store › 帳號 › 訂閱項目」。</p>
+
+<h2>六、兒童隱私</h2>
+<p>本 App 不針對 13 歲以下兒童設計，且不會蒐集任何使用者的個人資料。</p>
+
+<h2>七、政策變更</h2>
+<p>若本政策有所修訂，我們會更新本頁面並修改頁首的「最後更新日期」。重大變更將於 App 更新說明中一併告知。</p>
+
+<h2>八、聯絡我們</h2>
+<p>對本隱私權政策有任何疑問，歡迎來信：<br>
+<a href="mailto:94539marketing@gmail.com">94539marketing@gmail.com</a></p>
+
+</body>
+</html>
