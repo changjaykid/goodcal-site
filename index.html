@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>好用日曆 GoodCal — 選單列上的台灣日曆</title>
+<meta name="description" content="好用日曆：常駐 macOS 選單列，點一下就有農曆、連假倒數、天氣、行事曆、剪貼簿、匯率換算。不佔 Dock，免費試用 30 天。">
+<style>
+  :root{
+    --bg:#f2f2f7; --card:#ffffff; --ink:#1c1c1e; --gray:#8e8e93;
+    --border:rgba(0,0,0,0.08);
+    --blue:#4a6b8a;             /* 好用日曆藍灰主色 */
+    --blue-bg:#eaf0f6; --blue-ink:#3a5a78;
+    --lunar:#d8524f;            /* 台灣在地／農曆點綴 */
+    --lunar-bg:#fbe9e8; --lunar-ink:#b23b38;
+    --green-ink:#1e8e3e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px;}
+  a{color:var(--blue);text-decoration:none;}
+
+  /* Header */
+  header{padding:20px 0;}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:-0.3px;}
+  .brand img{width:34px;height:34px;border-radius:9px;}
+
+  /* Hero */
+  .hero{text-align:center;padding:36px 0 44px;}
+  .hero h1{font-size:44px;font-weight:800;letter-spacing:-1px;margin-bottom:14px;}
+  .hero .sub{font-size:19px;color:var(--gray);margin-bottom:10px;font-weight:600;}
+  .hero p{font-size:15px;color:var(--gray);max-width:480px;margin:0 auto 28px;}
+  .appstore-btn{
+    display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;
+    padding:13px 26px;border-radius:14px;font-size:15px;font-weight:600;
+  }
+  .appstore-btn small{display:block;font-size:10px;font-weight:400;opacity:.75;line-height:1;}
+  .appstore-btn .big{font-size:16px;line-height:1.1;}
+  .note{font-size:12px;color:var(--gray);margin-top:12px;}
+
+  /* Chips demo */
+  .chips{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:34px 0 0;}
+  .chip{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:600;border:1px solid var(--border);background:var(--card);}
+  .chip.tw{background:var(--lunar-bg);color:var(--lunar-ink);border-color:rgba(216,82,79,.25);}
+
+  /* Sections */
+  section{padding:38px 0;}
+  h2{font-size:24px;font-weight:700;letter-spacing:-0.4px;margin-bottom:6px;}
+  .lead{color:var(--gray);font-size:15px;margin-bottom:24px;}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px;margin-bottom:14px;}
+  .feature h3{font-size:16px;font-weight:700;margin-bottom:6px;}
+  .feature p{font-size:14px;color:var(--gray);}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  @media(max-width:560px){.grid{grid-template-columns:1fr;} .hero h1{font-size:36px;}}
+
+  /* How it works list */
+  .how h3{font-size:15px;font-weight:700;margin:18px 0 6px;}
+  .how h3:first-child{margin-top:0;}
+  .how p{font-size:14px;color:#555;}
+  .how strong{color:var(--ink);}
+
+  /* Pricing */
+  .price-row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;}
+  .price-row .plan{font-weight:700;font-size:16px;}
+  .price-row .cost{color:var(--gray);font-size:14px;}
+  .plist{list-style:none;font-size:14px;color:var(--gray);}
+  .plist li{padding:3px 0;padding-left:20px;position:relative;}
+  .plist li::before{content:"✓";position:absolute;left:0;color:var(--green-ink);font-weight:700;}
+
+  footer{text-align:center;padding:34px 0 46px;color:var(--gray);font-size:12px;}
+  footer a{color:var(--gray);margin:0 8px;}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <div class="brand"><img src="icon-web.png" alt="好用日曆圖示">好用日曆</div>
+  </header>
+
+  <div class="hero">
+    <h1>好用日曆</h1>
+    <div class="sub">選單列點一下，該知道的事一次到齊</div>
+    <p>常駐 macOS 選單列的台灣日曆。農曆、連假倒數、天氣、行事曆、剪貼簿、匯率換算——以前要開六個地方，現在點右上角一下，全在同一個下拉面板。不佔 Dock、不開視窗。</p>
+    <a class="appstore-btn" href="https://apps.apple.com/tw/app/id6792818699" aria-label="Download on the App Store">
+      <span></span>
+      <span><small>Download on the</small><span class="big">App Store</span></span>
+    </a>
+    <div class="note">支援 macOS 14.0 以上版本 · 免費試用 30 天，不需綁定付款方式</div>
+
+    <div class="chips">
+      <span class="chip tw">🏮 農曆</span>
+      <span class="chip tw">🚩 連假倒數</span>
+      <span class="chip">⛅ 天氣</span>
+      <span class="chip">📋 剪貼簿</span>
+      <span class="chip">💱 匯率換算</span>
+    </div>
+  </div>
+
+  <section>
+    <h2>為什麼是好用日曆</h2>
+    <p class="lead">把每天要查的一堆小事，收進點一下就開的面板。</p>
+    <div class="grid">
+      <div class="card feature"><h3>🏮 農曆與民俗</h3><p>農曆、干支、24 節氣自動標在月曆上。初一十五提醒、今日宜忌、下次拜拜日，一眼就懂。</p></div>
+      <div class="card feature"><h3>🚩 連假與國定假日</h3><p>自動更新政府行事曆（含補班日）。下個連假還有幾天、共放幾天、今年還剩幾個，排休超有感。</p></div>
+      <div class="card feature"><h3>📆 行事曆連動</h3><p>直接讀取 Mac 行事曆，Google、iCloud 行程自動出現。打「明天下午三點 開會」就能快速新增。</p></div>
+      <div class="card feature"><h3>⛅ 天氣與生活資訊</h3><p>所在地即時天氣、三日預報、降雨提醒。世界時鐘 70 城市、即時匯率與換算，出門前先知道。</p></div>
+      <div class="card feature"><h3>📋 順手小工具</h3><p>剪貼簿歷史（最近 5 筆）、便條紙、日期計算機、自訂倒數日。「開個 App 太麻煩」的小事點一下就在。</p></div>
+      <div class="card feature"><h3>🎨 完全依你的習慣</h3><p>拖曳把任何區塊移到任一欄任一位置。18 款主題（含跟隨系統的自動明暗）、選單列格式自選。</p></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>怎麼用</h2>
+    <p class="lead">安裝後，一切都在選單列右上角。</p>
+    <div class="card how">
+      <h3>點一下就展開</h3>
+      <p>App 不佔 Dock、不開主視窗。啟動後選單列會出現日期時間，點一下，面板就從上面掉下來。</p>
+      <h3>只顯示你要的</h3>
+      <p>每個區塊都能開關、用握把<strong>拖到任一欄任一位置</strong>。想看農曆就留農曆，想要系統監控就加系統監控。</p>
+      <h3>資料都是即時的</h3>
+      <p>天氣、空氣品質、匯率都抓<strong>當天真實資料</strong>；假日資料自動對照政府行事曆更新，離線也能用內建版本。</p>
+      <h3>安全省電</h3>
+      <p>系統資訊全用公開 API，不碰任何私有介面；面板關閉時自動暫停背景取樣，閒置幾乎不吃效能。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>方案</h2>
+    <p class="lead">先免費用滿一個月，喜歡再訂閱。</p>
+    <div class="card">
+      <div class="price-row"><span class="plan">免費試用</span><span class="cost">30 天・不綁卡</span></div>
+      <ul class="plist"><li>完整功能無限制</li><li>不需綁定任何付款方式</li></ul>
+    </div>
+    <div class="card">
+      <div class="price-row"><span class="plan">好用日曆 Pro</span><span class="cost">US$2.99 / 月</span></div>
+      <ul class="plist"><li>試用結束後繼續使用全部功能</li><li>每月自動續訂，隨時可於 App Store 取消</li></ul>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2>隱私優先</h2>
+    <p class="lead">不註冊、不追蹤、不外傳。</p>
+    <div class="card how">
+      <h3>不蒐集個人資料</h3>
+      <p>沒有帳號系統、沒有廣告與追蹤 SDK。所有設定與行事曆內容都<strong>只留在你的 Mac 上</strong>，不會上傳到任何伺服器。</p>
+      <h3>定位只為看天氣</h3>
+      <p>定位座標僅用於查詢當地天氣，不儲存、不記錄軌跡。拒絕授權時會自動改用台北，功能不受影響。</p>
+      <h3>剪貼簿只在本機</h3>
+      <p>剪貼簿歷史只存在記憶體、關閉 App 即清除，並會自動略過密碼管理器的內容。</p>
+      <p style="margin-top:14px;"><a href="privacy.html">閱讀完整隱私權政策 →</a></p>
+    </div>
+  </section>
+
+  <section id="support">
+    <h2>支援與聯絡</h2>
+    <p class="lead">有任何問題、建議或需要協助，歡迎來信。</p>
+    <div class="card">
+      <p style="font-size:15px;">電子郵件：<a href="mailto:94539marketing@gmail.com">94539marketing@gmail.com</a></p>
+      <p style="font-size:13.5px;color:var(--gray);margin-top:6px;">你也可以在 App 內「設定 → 關於 → 意見回饋」直接留言，信件會自動帶上版本資訊方便排查。</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 好用日曆 · Wei hao Chang　·
+    <a href="privacy.html">隱私權政策</a>·
+    <a href="#support">支援</a>
+  </footer>
+
+</div>
+
+</body>
+</html>
